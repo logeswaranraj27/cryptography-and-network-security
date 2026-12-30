@@ -1,0 +1,5 @@
+print("ECB: A ciphertext block error affects only its corresponding plaintext block.")
+print("CBC: A ciphertext block error corrupts the matching plaintext block")
+print("and one bit position in the next plaintext block.")
+print("Blocks beyond P2 are not affected.")
+print("A source P1 error changes C1 and affects only C1, not later CBC ciphertext blocks.")

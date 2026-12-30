@@ -1,0 +1,6 @@
+lanes = int(input("Enter number of capacity lanes (for SHA-3-1024: 32): "))
+zero = set(range(lanes))
+print("Initially, all", lanes, "capacity lanes are zero.")
+print("In each permutation round, nonzero rate lanes can change positions.")
+print("Ignoring real permutation mixing, one or more rounds are needed")
+print("for zero lanes to become nonzero.")
